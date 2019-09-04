@@ -1,1 +1,1 @@
-Welcome to the Minigame wiki!
+* [[程序wiki]]
