@@ -23,6 +23,8 @@
 ![](CreateMapObjects.png)  
 在对地图进行内容添加或修改后如果需要保存，首先选中BaseMap(最顶层的和地图同名的GameObject)，如下图所示：  
 ![](SaveMap.png)  
-点击`保存`按钮即可。
-
+点击`保存`按钮即可。  
+另外编辑地图还需要注意几点：
+  * 对地图中的Ground、Barrier、MeltGround、CommonObjects的修改不要进行 **Apply** 操作。
+  * 一般情况下不要编辑MapTemplete这个地图，这个地图是模版，不是用在游戏里的地图。
 
