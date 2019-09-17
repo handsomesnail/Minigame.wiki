@@ -28,7 +28,7 @@
   * 对地图中的Ground、Barrier、MeltGround、CommonObjects的修改不要进行 **Apply** 操作。
   * 一般情况下不要编辑MapTemplete这个地图，这个地图是模版，不是用在游戏里的地图。
   * 地图中主要编辑以下内容  
-    * Background对应Sprite的图片：作为该地图的背景。
+    * Background对应Sprite的图片：作为该地图的背景。注意要设定导入的背景图片资源的Pixels Per Unit为100，且不要修改Background的scale缩放(1)和Camera的Size(5.4)。(保证图片在1080P设备上的清晰度)
     * CamCollider的范围：作为摄像机移动的范围，一般把边界设定为背景图的边界即可。
     * BornPoint的Position坐标：作为角色在该地图中的出生点(起始点)。
     * 添加MeltArea(可溶入区域)作为角色溶入溶出的目标，注意设定该溶入区域对应的颜色索引。
