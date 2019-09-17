@@ -31,7 +31,7 @@
     * Background对应Sprite的图片：作为该地图的背景。注意要设定导入的背景图片资源的Pixels Per Unit为100，且不要修改Background的scale缩放(1)和Camera的Size(5.4)。(保证图片在1080P设备上的清晰度)
     * CamCollider的范围：作为摄像机移动的范围，一般把边界设定为背景图的边界即可。
     * BornPoint的Position坐标：作为角色在该地图中的出生点(起始点)。
-    * 添加MeltArea(可溶入区域)作为角色溶入溶出的目标，注意设定该溶入区域对应的颜色索引。
+    * 添加MeltArea(可溶入区域)作为角色溶入溶出的目标，注意设定该溶入区域对应的ColorIndex(颜色索引)。
     * 添加Ground(地面)作为角色移动的平台。
     * 添加Barrier(障碍物)划定角色能够移动的范围，注意要设定障碍物的作用条件，指定完全生效(Default)或仅正常状态生效(Normal)或仅溶入状态生效(Melted)。
     * 添加其它可复用的元素，后续还会在场景右键添加的Yoroshiku/目录下添加更多游戏中通用的物件。
