@@ -13,6 +13,6 @@
 不同模块只能通过Command通信(命令模式)，Command内包含需要传递的参数。CallerBehaviour提供Call(不带返回值)和Post(带返回值)方法向某个模块发送xxxxCommand，执行对应Controller中的OnxxxxCommand方法(反射匹配字符串"On"+Command名)，Command需要通过重写GetController方法来指定Controller，所有Controller都默认继承CallerBehaviour。
 
 ### 约定
-* 以标准1080P为目标分辨率
+* 以标准1080P为目标分辨率(16:9-2:1范围内) 多处部分黑色填充
 * 碰撞方面，Player只与MeltArea、Ground、Barrier几个层碰撞。MeltArea是触发器碰撞用于判断溶入，Ground可碰撞并且能在上面跳、Barrier只是单纯的碰撞不能跳跃。Ground和Barrier只是作为区分能否跳跃，在什么状态下触发碰撞由BarrierType字段控制。
 * 渲染顺序方面，在Layer层, 其它<Input<Loading。在其它中的SortingLayer: Default<Map<Splatter<Player
