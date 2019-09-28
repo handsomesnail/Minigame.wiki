@@ -14,5 +14,5 @@
 
 ### 约定
 * 以标准1080P为目标分辨率(16:9-2:1范围内) 多处部分黑色填充
-* 碰撞方面，Player只与MeltArea、Ground、Barrier几个层碰撞。MeltArea是触发器碰撞用于判断溶入，Ground可碰撞并且能在上面跳、Barrier只是单纯的碰撞不能跳跃。Ground和Barrier只是作为区分能否跳跃，在什么状态下触发碰撞由BarrierType字段控制。
-* 渲染顺序方面，在Layer层, 其它<Input<Loading。在其它中的SortingLayer: Default<Background<Map<<Player<Foreground
+* 碰撞方面，**【注意Ground层已废弃】Player只与MeltArea、MeltBarrier、Barrier, AlwaysBarrier几个层碰撞。MeltArea是触发器碰撞用于判断溶入，MeltBarrier只能在人物溶入状态下碰撞，Barrier只能在人物正常状态下碰撞，AlwaysBarrier可以在任何时候碰撞。
+* 渲染顺序方面，在Layer层, 其它(GamingView中的Layer)<Input<Loading。在其它中的SortingLayer: Default<Background<Map<Player<Foreground
