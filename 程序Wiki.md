@@ -15,4 +15,4 @@
 ### 约定
 * 以标准1080P为目标分辨率(16:9-2:1范围内) 多处部分黑色填充
 * 碰撞方面，Player只与MeltArea、Ground、Barrier几个层碰撞。MeltArea是触发器碰撞用于判断溶入，Ground可碰撞并且能在上面跳、Barrier只是单纯的碰撞不能跳跃。Ground和Barrier只是作为区分能否跳跃，在什么状态下触发碰撞由BarrierType字段控制。
-* 渲染顺序方面，在Layer层, 其它<Input<Loading。在其它中的SortingLayer: Default<Map<Splatter<Player
+* 渲染顺序方面，在Layer层, 其它<Input<Loading。在其它中的SortingLayer: Default<Background<Map<<Player<Foreground
